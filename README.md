@@ -33,3 +33,5 @@ Every sound is additive bronze-gong synthesis on the Web Audio clock — inharmo
 - Reduced-motion and screen-reader support included.
 
 Code, visuals and sound generated procedurally; no third-party assets.
+
+Docs: [Architecture](docs/ARCHITECTURE.md) · [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
