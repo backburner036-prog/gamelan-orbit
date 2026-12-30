@@ -1,5 +1,8 @@
 # Gamelan Orbit — Nusantara Rhythm
 
+**Docs:** [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
+
 ![Gamelan Orbit gameplay: bronze gong lanes D F J K before a code-drawn Borobudur, framed by wayang gunungan](thumbnail.png)
 
 **Play:** https://backburner036-prog.github.io/gamelan-orbit/
